@@ -1,0 +1,33 @@
+
+# Terraform
+
+*.tfstate
+
+*.tfstate.*
+
+.terraform/
+
+.terraform.lock.hcl
+
+crash.log
+
+
+
+# Keys / secrets
+
+*.pem
+
+*.key
+
+id_rsa*
+
+terraform.tfvars
+
+*.tfvars
+
+
+
+# Ansible
+
+*.retry
+
